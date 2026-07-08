@@ -23,3 +23,11 @@
     justify-content: left;
   }
 
+
+  .card1{
+    background-color: #fff;
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly;
+
+  }
